@@ -1,0 +1,1 @@
+{"name":"highway-driving-simulator","version":"0.1.0","type":"module","scripts":{"start":"python3 -m http.server 8080","test":"node --test tests/*.js"},"dependencies":{"three":"^0.170.0"}}

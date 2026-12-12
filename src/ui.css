@@ -1,0 +1,13 @@
+html,body{margin:0;height:100%;overflow:hidden;background:#111820;color:#eef2f5;font:14px system-ui,sans-serif;touch-action:none;user-select:none;-webkit-user-select:none}
+canvas#c{position:fixed;inset:0;width:100%;height:100%}
+button{background:#17212bd9;color:inherit;border:1px solid #6c8296;border-radius:6px;padding:8px;font:inherit}
+#bar{position:fixed;top:6px;right:8px;display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end;max-width:34%}
+#hud{position:fixed;top:8px;left:8px;text-shadow:0 1px 3px #000}#msg{color:#ffb347;font-weight:600}
+#start,#rotate{position:fixed;inset:0;background:#111820ee;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:20px}
+#go{background:#e8a33d;color:#111;padding:14px 28px;font-weight:700}
+#settings{position:fixed;inset:10% 20%;background:#17212bf5;padding:16px;overflow:auto;border-radius:10px}
+#settings label{display:flex;justify-content:space-between;margin:8px 0}
+[hidden]{display:none!important}#touch,#rotate{display:none}
+@media(pointer:coarse){#touch{display:block}#touch div{position:fixed;bottom:12px;border:1px solid #9db;border-radius:14px;background:#17212b88;display:flex;align-items:center;justify-content:center;touch-action:none}
+#steer{left:16px;width:32vw;height:74px}#gas{right:16px;width:78px;height:130px}#brake{right:114px;width:78px;height:96px}}
+@media(pointer:coarse) and (orientation:portrait){#rotate{display:flex;z-index:9}}
